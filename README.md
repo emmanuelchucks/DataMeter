@@ -4,6 +4,10 @@ A macOS app for tracking how much network data each app/process uses on your Mac
 
 DataMeter is designed for everyday network data-usage awareness: keep it running, let it launch at login, and use the dashboard to see which apps are consuming data today, this week, this month, or during the current session.
 
+## Requirements
+
+macOS 15 or later.
+
 ## Features
 
 - Per-app/process network usage tracking using macOS `nettop`.

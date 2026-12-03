@@ -2,7 +2,7 @@
 
 ## Reporting a vulnerability
 
-Please report security or privacy issues privately to the maintainer before opening a public issue.
+Please report security or privacy issues privately through GitHub: on the repository's **Security** tab, choose **Report a vulnerability**. Don't open a public issue for them.
 
 Include:
 

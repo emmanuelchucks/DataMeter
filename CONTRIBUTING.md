@@ -21,6 +21,8 @@ xcodebuild -project DataMeter.xcodeproj -scheme DataMeter -configuration Debug -
 scripts/smoke-macos.sh
 ```
 
+The smoke check drives the installed app with [agent-device](https://github.com/callstack/agent-device), so install that first.
+
 ## Architecture direction
 
 Keep the app split into:
