@@ -18,7 +18,10 @@ struct DashboardView: View {
             }
         }
         .padding(20)
-        .onAppear { viewModel.surfaceAppeared() }
+        .onAppear {
+            viewModel.surfaceAppeared()
+            WindowPresence.shared.refresh()
+        }
         .onDisappear { viewModel.surfaceDisappeared() }
     }
 

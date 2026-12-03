@@ -3,7 +3,6 @@ import SwiftUI
 
 struct SettingsView: View {
     @Environment(\.appearsActive) private var appearsActive
-    @StateObject private var appearanceSettings = AppAppearanceSettings.shared
     @State private var launchAtLogin = SMAppService.mainApp.status == .enabled
     @State private var launchAtLoginError: String?
 
@@ -25,18 +24,12 @@ struct SettingsView: View {
                 }
             }
 
-            Section("Appearance") {
-                Toggle("Show Dock icon", isOn: $appearanceSettings.showDockIcon)
-                    .accessibilityHint("Shows or hides DataMeter in the Dock")
-                Text("Turn this off to keep DataMeter as a quiet menu bar utility.")
-                    .font(.callout)
-                    .foregroundStyle(.secondary)
-            }
         }
         .formStyle(.grouped)
         .padding()
         .frame(width: 440)
         .onAppear {
+            WindowPresence.shared.refresh()
             refreshLaunchAtLogin()
         }
         .onChange(of: appearsActive) { _, isActive in

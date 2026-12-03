@@ -14,7 +14,7 @@ DataMeter is designed for everyday network data-usage awareness: keep it running
 - App icons and nicer app names when macOS can resolve the process to an app bundle.
 - Local SQLite history at `~/Library/Application Support/DataMeter/usage.sqlite`.
 - Optional Launch at Login so totals keep accumulating after you opt in.
-- Menu bar companion view.
+- Lives in the menu bar; shows in the Dock and app switcher only while the dashboard or Settings is open.
 
 ## Project structure
 

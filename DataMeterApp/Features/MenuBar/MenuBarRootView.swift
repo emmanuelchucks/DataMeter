@@ -49,8 +49,9 @@ struct MenuBarRootView: View {
             Divider()
 
             HStack {
-                Button("Settings") { openSettings() }
+                Button("Open Dashboard") { WindowPresence.shared.showDashboard() }
                 Spacer()
+                Button("Settings") { WindowPresence.shared.showSettings(openSettings) }
                 Button("Quit") { NSApplication.shared.terminate(nil) }
             }
         }
